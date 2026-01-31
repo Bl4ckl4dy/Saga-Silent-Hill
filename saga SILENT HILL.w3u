@@ -1,0 +1,80 @@
+
+
+{
+"name": "Silent Hill",
+"image": "https://pics.filmaffinity.com/silent_hill-444831227-large.jpg",
+"url": "https://sagas-af1cionados.vercel.app/saga%20SILENT%20HILL.w3u",
+"info": "bY Virgin Mary",
+"author": "🅰️🅵1🅲🅸🅾️🅽🅰️🅳🅾️🆂",
+"telegram": "@YIsus_mEx",
+"stations":[
+
+{
+"name": "Silent Hill 1",
+"image": "https://pics.filmaffinity.com/silent_hill-444831227-large.jpg",
+"url": "https://byseraguci.com/d/1ohypkz2v4pq/silent-hill-1-2006-pelicula-castellano-1080p
+",
+"info": "[Español 2006]",
+"embed": "",
+"isHost": "true",
+"online": "true",
+"userAgent":"PlusMediaPlayer/0.0.9",
+"import": false
+},
+{
+"name": "Silent Hill 1",
+"image": "https://pics.filmaffinity.com/silent_hill-444831227-large.jpg",
+"url": "https://byseraguci.com/d/vfs3o205uh65/silent-hill-1-2006-pelicula-latino-1080p",
+"info": "[Latino 2006]",
+"embed": "",
+"isHost": "true",
+"online": "true",
+"userAgent":"PlusMediaPlayer/0.0.9",
+"import": false
+},
+{
+"name": "Silent Hill 1",
+"image": "https://pics.filmaffinity.com/silent_hill-444831227-large.jpg",
+"url": "https://byseraguci.com/d/sv1zvi71b9i3/silent-hill-1-2006-pelicula-vose-1080p",
+"info": "[VOSE 2006]",
+"embed": "",
+"isHost": "true",
+"online": "true",
+"userAgent":"PlusMediaPlayer/0.0.9",
+"import": false
+},
+{
+"name": "Silent Hill 2",
+"image": "https://pics.filmaffinity.com/silent_hill_revelation_3d_silent_hill_2-844320322-large.jpg",
+"url": "https://byseraguci.com/d/a3pp4owmbznd/silent-hill-2-2012-pelicula-latino-1080p",
+"info": "[Latino 2012]",
+"embed": "",
+"isHost": "true",
+"online": "true",
+"userAgent":"PlusMediaPlayer/0.0.9",
+"import": false
+},
+{
+"name": "Silent Hill 2",
+"image": "https://pics.filmaffinity.com/silent_hill_revelation_3d_silent_hill_2-844320322-large.jpg",
+"url": "https://byseraguci.com/d/cctfed69a1hb/silent-hill-2-2012-pelicula-vose-1080p",
+"info": "[VOSE 2012]",
+"embed": "",
+"isHost": "true",
+"online": "true",
+"userAgent":"PlusMediaPlayer/0.0.9",
+"import": false
+}
+
+]
+}
+
+
+
+
+
+
+
+
+
+
